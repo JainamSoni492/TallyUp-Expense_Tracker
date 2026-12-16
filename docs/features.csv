@@ -1,0 +1,29 @@
+feature,area,priority,original,clone,notes
+Add income and expense,transactions,must,yes,yes,
+Edit and delete transaction,transactions,must,yes,yes,
+Categories with custom icons,categories,must,yes,yes,28 icons + 10 colours
+Add edit delete categories,categories,must,yes,yes,delete blocked if in use
+Multiple accounts,accounts,must,yes,yes,cash / bank / card / wallet
+Swipeable account cards (Accounts tab),accounts,must,yes,yes,horizontal pager; tap opens account details
+Account details with filtered history,accounts,must,yes,yes,own entries plus transfers in/out
+Transfers between accounts,accounts,must,yes,yes,not counted as income or expense
+Filter daily weekly monthly yearly,transactions,must,yes,yes,with previous/next
+Category overview graph,overview,must,yes,yes,donut chart
+Search transactions,transactions,should,yes,yes,
+Recurring EMIs and subscriptions,recurring,should,yes,yes,posts on app open
+Quick add with default account,transactions,should,unknown,yes,remembers last used account
+Light dark system theme,settings,should,yes,yes,
+Currency symbol,settings,should,unknown,yes,
+Export CSV,settings,could,unknown,yes,
+Home screen widget,extras,could,unknown,no,not built
+Backup and restore,extras,could,unknown,no,not built
+Budgets,extras,could,unknown,no,not built
+PIN or biometric lock,extras,could,unknown,no,not built
+Import CSV with preview and duplicate review,settings,must,unknown,yes,Paisa column names unverified
+Safe category delete (move then delete),categories,must,unknown,yes,
+Export JSON backup,settings,must,unknown,yes,own format; restorable
+Import JSON (Paisa backup v3 and own backup),settings,must,unknown,yes,Paisa mapping verified on one file only
+Home dashboard cards (reorder / hide),home,must,yes,yes,Phase 4 Part 1; not compiled yet
+Analytics screen with range filter and interactive charts,analytics,must,yes,yes,Phase 4 Part 1; not compiled yet
+Money & Tools screen,navigation,must,yes,yes,Phase 4 Part 1; unbuilt tools show Coming soon
+Budgets / Loans / Goals / Labels / People / Bill splitter,extras,should,yes,no,needs new tables; later phase

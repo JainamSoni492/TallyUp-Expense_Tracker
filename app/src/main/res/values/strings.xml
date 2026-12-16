@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TallyUp</string>
+    <string name="quick_expense_label">Quick expense</string>
+    <string name="quick_expense_short">Expense</string>
+    <string name="quick_income_short">Income</string>
+    <string name="quick_expense_long">Add an expense</string>
+    <string name="quick_income_long">Add income</string>
+</resources>

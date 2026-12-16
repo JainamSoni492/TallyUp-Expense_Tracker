@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="quick_expense"
+        android:enabled="true"
+        android:icon="@drawable/ic_quick_add"
+        android:shortcutShortLabel="@string/quick_expense_short"
+        android:shortcutLongLabel="@string/quick_expense_long">
+        <intent
+            android:action="com.example.tallyup.QUICK_EXPENSE"
+            android:targetPackage="com.example.tallyup"
+            android:targetClass="com.example.tallyup.quick.QuickExpenseActivity">
+            <extra android:name="income" android:value="false" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="quick_income"
+        android:enabled="true"
+        android:icon="@drawable/ic_quick_add"
+        android:shortcutShortLabel="@string/quick_income_short"
+        android:shortcutLongLabel="@string/quick_income_long">
+        <intent
+            android:action="com.example.tallyup.QUICK_EXPENSE"
+            android:targetPackage="com.example.tallyup"
+            android:targetClass="com.example.tallyup.quick.QuickExpenseActivity">
+            <extra android:name="income" android:value="true" />
+        </intent>
+    </shortcut>
+</shortcuts>

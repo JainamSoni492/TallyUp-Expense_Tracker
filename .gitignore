@@ -1,0 +1,17 @@
+# Gradle / Android Studio
+.gradle/
+build/
+*/build/
+local.properties
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+# OS
+.DS_Store
+Thumbs.db
+# Signing (never commit these)
+*.jks
+*.keystore
+keystore.properties

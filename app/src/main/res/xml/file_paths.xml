@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Temporary camera captures only. Saved receipts live in filesDir/receipts and are never shared. -->
+    <cache-path name="capture" path="capture/" />
+</paths>
