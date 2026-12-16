@@ -17,6 +17,14 @@ Everything you enter stays on your phone: no account, no ads, no servers.
 - **Data**: CSV import and export, JSON backup and restore
 - **Privacy**: all data is stored locally; optional app lock
 
+## Built with
+
+[![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)](https://kotlinlang.org)
+[![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
+[![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)](https://developer.android.com)
+
+Kotlin, Jetpack Compose (Material 3), Room database, DataStore, Navigation Compose and Coroutines.
+
 ## Build and run
 
 Requirements: [Android Studio](https://developer.android.com/studio) (recent stable), JDK 17 (bundled with Android Studio) and an Android 8.0+ (API 26) device or emulator.
